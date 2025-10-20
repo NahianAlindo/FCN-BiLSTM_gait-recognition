@@ -1,4 +1,4 @@
-# Gait Recognition
+# Accurate gait recognition with inertial sensors using a new FCN-BiLSTM architecture
 
 [![Author](https://img.shields.io/badge/author-NahianAlindo-red)](https://github.com/NahianAlindo/)
 [![Author](https://img.shields.io/badge/author-utshabkg-red)](https://github.com/utshabkg/)
